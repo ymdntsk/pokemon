@@ -1,37 +1,47 @@
-
 /* ====================================================== */
 
 .poppins-bold {
-  font-family: "Poppins", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
 }
+
 .poppins-regular {
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 /* ======================================================*/
 /* Reset de CSS */
 /* Seleciona todos os elementos do HTMl */
-*{
-margin: 0;
-box-sizing: border-box;
-/* ^^Deixa Tudo dentro da caixa *-* */
+* {
+    margin: 0;
+    box-sizing: border-box;
+    /* ^^Deixa Tudo dentro da caixa *-* */
 }
+
 /* --------------------------------------------- */
-body{
+body {
     background-color: #efeff2;
 }
+
 /* --------------------------------------------- */
 
-.conteudo header h1{
+.conteudo header h1 {
     color: #01a1a1;
-   font-size: 96px;
-   text-align: center;
+    font-size: 96px;
+    text-align: center; 
 }
 
+/* --------------------------------------------- */
 
-
-
+.card {
+    width: 320px;
+    box-shadow: 12px 12px 24px -3px #d1d5db,-12px -12px 24px 0px #d1d5db;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column ;
+    align-items: center;
+}
