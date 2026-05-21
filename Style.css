@@ -24,6 +24,7 @@
 /* --------------------------------------------- */
 body {
     background-color: #efeff2;
+    font-family: "Poppins", sans-serif;
 }
 
 /* --------------------------------------------- */
@@ -31,17 +32,149 @@ body {
 .conteudo header h1 {
     color: #01a1a1;
     font-size: 96px;
-    text-align: center; 
+    text-align: center;
+    filter:
+        drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.54));
 }
 
 /* --------------------------------------------- */
 
 .card {
     width: 320px;
-    box-shadow: 12px 12px 24px -3px #d1d5db,-12px -12px 24px 0px #d1d5db;
+    box-shadow: 12px 12px 24px -3px #d1d5db, -12px -12px 24px 0px #d1d5db;
     border-radius: 30px;
     padding: 20px;
     display: flex;
-    flex-direction: column ;
+    flex-direction: column;
     align-items: center;
+
+}
+
+/* --------------------------------------------- */
+
+.aro-avatar {
+    border: 12px solid transparent;
+    width: 130%;
+    height: 130%;
+    border-radius: 100%;
+    position: absolute;
+
+
+}
+
+.avatar-container {
+    position: relative;
+    box-shadow: 12px 12px 24px -3px #d1d5db, -12px -12px 24px 0px #d1d5db;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 12PX solid transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.card.planta .aro-avatar {
+    border-bottom-color: #68c772;
+    border-left-color: #68c772;
+    transform: rotate(30deg);
+    border-right-color: #68c772;
+
+
+}
+
+.card.agua .aro-avatar {
+    border-bottom-color: #48bbed;
+    border-left-color: #48bbed;
+    transform: rotate(30deg);
+    border-right-color: #48bbed;
+
+}
+
+.card.fogo .aro-avatar {
+    border-bottom-color: #f17f1a;
+    border-left-color: #f17f1a;
+    transform: rotate(30deg);
+    border-right-color: #f17f1a;
+
+}
+
+.card.eletrico .aro-avatar {
+    border-bottom-color: #edc448;
+    border-left-color: #edc448;
+    transform: rotate(30deg);
+    border-right-color: #edc448;
+
+}
+
+.avatar-container img {
+    width: 120px;
+    height: 120px;
+    filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.15));
+}
+
+.nome-pokemon {
+    font-size: 24px;
+    color: #333;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.tipo-pokemon {
+    font-size: 0.9rem;
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+}
+
+
+/* --------------------------------------------- */
+
+.lista-estatisticas {
+    width: 100%;
+}
+
+.barra-estatistica {
+   height: 10px;
+   background-color: #f0f3f6;
+   border-radius: 10px;
+   box-shadow: inset 4px 4px 8px #d1d5db, inset -4px -4px 8px #fff;
+   position: relative;
+
+}
+
+.barra-preenchimento {
+    height: 100%;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.card.planta .barra-preenchimento {
+    background-color: #68c772;
+}
+
+.card.agua .barra-preenchimento {
+    background-color: #48bbed;
+}
+
+.card.fogo .barra-preenchimento {
+    background-color: #f17f1a;
+
+}
+
+.card.eletrico .barra-preenchimento {
+    background-color: #edc448;
+
+
+}
+
+.cards-lista {
+    display: flex;
+    gap: 15px;
+    justify-content: space-evenly;
+    align-items: center;
+
 }
